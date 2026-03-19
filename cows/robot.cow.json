@@ -1,0 +1,12 @@
+{
+  "template": [
+    "        $thoughts   [$eyes]",
+    "         $thoughts  (+=)=C",
+    "            |$tongue|",
+    "            OOO"
+  ],
+  "defaults": {
+    "eyes": "OO",
+    "tongue": "U "
+  }
+}
